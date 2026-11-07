@@ -1,7 +1,7 @@
 # Hi, I'm Thomas
 
 - studying cs & math at arizona state 🌵
-- quant analyst @ asu student investment fund) 📊
+- quant analyst @ asu student investment fund 📊
 - prev swe intern @ meriti, research @ machine learning lab🔬
 - reach out @ yunghint@asu.edu 👋
 
