@@ -1,11 +1,10 @@
-# Hi, I'm Thomas
+﻿# Hi, I'm Thomas
 
-- studying cs & math at arizona state 🌵
-- quant analyst @ asu student investment fund 📊
-- prev swe intern @ meriti, research @ machine learning lab🔬
-- reach out @ yunghint@asu.edu 👋
+- studying cs & math at arizona state ðŸŒµ
+- quant analyst @ asu student investment fund ðŸ“Š
+- prev swe intern @ meriti, research @ machine learning labðŸ”¬
 
-### 🖥️ Languages, Frameworks, and Tools
+### ðŸ–¥ï¸ Languages, Frameworks, and Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
